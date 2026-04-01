@@ -1,15 +1,52 @@
 # Epic Fury Projects
 
-A collection of links to projects related to Operation Epic Fury and the Israel-US-Iran War of 2026.
+A curated collection of links to projects related to Operation Epic Fury and the Israel-US-Iran War of 2026.
 
-## Projects
+## Epic Fury
 
-*Links to be added.*
+- [EpicFuryLive](https://github.com/dcrypt-007/EpicFuryLive)
+- [war-alerting-system](https://github.com/blorby/war-alerting-system)
+- [iran-israel-us-timeline](https://github.com/StardustWhisper/iran-israel-us-timeline)
+- [usii-tracker](https://github.com/drbreadtoast/usii-tracker)
+- [NLP_SENTIMENT_TOPIC](https://github.com/haji1593/NLP_SENTIMENT_TOPIC)
+- [Iran-Israel-War-2026-OSINT-Data](https://github.com/danielrosehill/Iran-Israel-War-2026-OSINT-Data)
+- [Iran-Israel-War-OSINT](https://github.com/danielrosehill/Iran-Israel-War-OSINT)
+- [OperationEpicFury](https://github.com/FZ1010/OperationEpicFury)
 
-## Background
+## Dashboards
 
-Operation Epic Fury refers to the joint US-Israel military campaign against Iran in 2026. These projects document, analyse, or provide tools related to that conflict.
+- [INSS Lions Roar Data](https://www.inss.org.il/publication/lions-roar-data/)
+- [SOCRadar Iran-Israel Cyber Conflict Dashboard](https://socradar.io/iran-israel-cyber-conflict-dashboard/)
+- [World Monitor](https://www.worldmonitor.app/) — [source](https://github.com/koala73/worldmonitor)
+- [Iran Monitor](https://www.iranmonitor.org/)
+- [WW3](https://github.com/stevecrafted/WW3)
 
-## License
+## Cockpits
 
-This repository is a curated link collection. Individual linked projects have their own licenses.
+- [Signal Cockpit](https://signalcockpit.com/)
+
+## Red Alert
+
+- [Red-Alert-Geodash](https://github.com/danielrosehill/Red-Alert-Geodash)
+
+## Data
+
+- [IsraelIranConflict](https://github.com/fastfire/IsraelIranConflict)
+- [Iran-War-Media](https://github.com/AlbinTouma/Iran-War-Media)
+
+## Briefings
+
+- [iran](https://github.com/chromadharma/iran)
+
+## 2025
+
+- [iran-internet-shutdown-2025-analysis](https://github.com/arash-aryapour/iran-internet-shutdown-2025-analysis)
+
+## Bots and Alerting
+
+- [magen-yehuda-bot](https://github.com/magen-yehuda-intel/magen-yehuda-bot)
+- [hormuz-index](https://github.com/ipalumbo73/hormuz-index)
+
+## Vision
+
+- [drone-detector](https://github.com/DeepPythonist/drone-detector)
